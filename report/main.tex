@@ -1,0 +1,64 @@
+\documentclass[11pt,a4paper]{article}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage[margin=27mm]{geometry}
+\usepackage{booktabs,tabularx,xcolor}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\definecolor{ink}{HTML}{16394A}
+\hypersetup{pdftitle={How Dating Apps Decide Who You See},pdfsubject={Comparative study of matchmaking algorithms, working template}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+% Replace each writing prompt with your own text. Cite sources with
+% \cite{pizzato2010}, for example. Add new records to sources.bib.
+\newcommand{\prompt}[1]{\textit{#1}\par}
+\begin{document}
+{\small\sffamily\color{ink} RESEARCH REPORT\quad /\quad WORKING TEMPLATE}\par
+\bigskip
+{\huge\bfseries How Dating Apps Decide Who You See}\par
+{\Large A Comparative Study of Matchmaking Algorithms}\par
+\medskip
+Avaz Hasanli
+\bigskip
+
+\begin{abstract}
+\prompt{Complete this paragraph last. State the question, identify the sources and cases actually examined, and summarize the most important comparison and its limitation.}
+\end{abstract}
+
+\section{Research question and objectives}
+How do dating apps differ in the way they select and rank the profiles each person sees?
+\prompt{Explain what led you to this question. Define what you mean by a recommendation and a match. Name the apps you examine and explain why you selected them.}
+
+\section{Sources and comparison method}
+\prompt{Describe the search you actually carried out. Give the search terms, dates and selection criteria. Explain how you traced claims to papers or platform documents and how you recorded undisclosed details.}
+
+\section{Literature review}
+\prompt{Choose two studies that address a similar recommendation problem. For each, identify the data, the algorithm, the baseline and the outcome measured. Give a table or page number for each result you discuss. Explain whether those results can be compared.}
+
+\section{Comparative analysis}
+\prompt{Follow a profile from eligibility through ranking. Identify what information the method uses about each person. Use the table below to organize your evidence, then explain the most consequential similarity or difference in your own words.}
+
+\begin{tabularx}{\linewidth}{@{}l*{3}{>{\raggedright\arraybackslash}X}@{}}
+\toprule
+Case & Documented input & Role in selection or ranking & Source and locator \\
+\midrule
+% Add one row per supported mechanism, with a citation and a locator.
+\emph{App or method} & \emph{Signal} & \emph{Documented effect} & \emph{Page or section} \\
+\bottomrule
+\end{tabularx}
+
+\section{Evaluation and limitations}
+\prompt{Choose a paper that measures recommendation quality. What counted as success? Identify the denominator, the population and an outcome the study could not observe. Describe how that limits your interpretation.}
+
+% If you conduct an original experiment, add its setup, inputs, procedure,
+% results and limitations here. Attribute published experiments to their authors.
+\section{Conclusion}
+\prompt{Answer the main question using your strongest documented comparison. Identify a specific uncertainty and what evidence would help resolve it.}
+
+% The template lists starting sources. For the finished report, remove
+% the next two lines so only works cited in your text appear as references.
+\renewcommand{\refname}{Starting references}
+\nocite{pizzato2010,finkel2012,tinder,okcupid}
+\bibliographystyle{plain}
+\bibliography{sources}
+\end{document}

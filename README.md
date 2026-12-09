@@ -6,6 +6,7 @@ The main cases are Tinder, Hinge, Bumble, OkCupid and Badoo. The comparison draw
 
 ## Explore the study
 
+- [Report template (PDF)](report/report-template.pdf) and [Overleaf source ZIP](report/overleaf-template.zip). To edit, choose **New Project → Upload Project** in Overleaf and upload the ZIP.
 - [Research guide](research/guide.md) — the comparison questions, search method and evidence criteria.
 - [Annotated resource list](research/resources.md) — papers, product documentation, talks and media leads.
 - [Evidence register](research/evidence.md) — individual claims traced to their sources, with limits on what the evidence supports.
