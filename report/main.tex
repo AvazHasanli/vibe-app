@@ -1,6 +1,6 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=26mm]{geometry}
-\usepackage{booktabs,tabularx,array,xcolor,microtype}
+\usepackage{booktabs,tabularx,array,xcolor,microtype,fancyvrb}
 \usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
 \input{glyphtounicode}
 \pdfgentounicode=1
@@ -11,11 +11,11 @@
 \newcommand{\nextsection}[1]{\clearpage\section{#1}}
 \title{How Dating Apps Decide Who You See\\[4pt]\large A Comparative Study of Matchmaking Algorithms}
 \author{Independent research \textperiodcentered\ AI-assisted reference edition}
-\date{9 December 2026}
+\date{10 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Dating apps decide which encounters become possible before they observe a single swipe. This review compares the decisions documented for Tinder, Hinge, OkCupid, Bumble and Badoo with published work on reciprocal recommendation. Evidence varies by platform: a named ranking input, a displayed compatibility score and permission to send a message describe different decisions. A worked example isolates the effect of predicting mutual interest. With the same three candidates, a change of objective moves the highest-ranked profile to last place. Accounting for the recipient's opportunity to see the viewer changes the order again. These results illustrate why a match rate alone cannot identify the algorithm behind a feed. The evidence consists of published sources and explicitly synthetic examples. The next edition can extend the comparison with firsthand accounts.
+Dating apps decide which encounters become possible before they observe a single swipe. This review compares the decisions documented for Tinder, Hinge, OkCupid, Bumble and Badoo with published work on reciprocal recommendation. Evidence varies by platform: a named ranking input, a displayed compatibility score and permission to send a message describe different decisions. A worked example isolates the effect of predicting mutual interest. With the same three candidates, a change of objective moves the highest-ranked profile to last place. Accounting for the recipient's opportunity to see the viewer changes the order again. These results illustrate why a match rate alone cannot identify the algorithm behind a feed. A small executable experiment also shows how backtracking resolves a conflict when two viewers compete for one introduction. The next edition can extend the comparison with firsthand accounts.
 \end{abstract}
 \section{The decision before the swipe}
 Imagine opening two apps on the same evening with the same age range and distance preference. The first profiles could differ because different people joined, because the services interpret a preference differently, or because each predicts a different outcome for an introduction. Looking at the screens cannot distinguish these explanations. It does identify the question that an algorithmic comparison needs to answer. At which decision did the lists diverge?
@@ -43,7 +43,7 @@ One source trail began with a reel about swipe apps and mental health. Its cited
 This edition uses the project's collected bibliography. Several publishers and app sites were inaccessible during the final preparation pass. Feature descriptions reflect the cited material and earlier source checks. Exact current settings and regional rollouts were not audited. No accounts were created for this analysis. The worked example uses invented probabilities, and the interview protocol later in the report describes prospective work.
 
 \nextsection{From eligibility to reciprocal prediction}
-Let $C_u(t)$ be the set of profiles eligible for viewer $u$ at time $t$. Eligibility can depend on a constraint, availability or a prior interaction. A hard constraint removes a candidate from the set. A soft preference changes the order of candidates who remain. A claim that a platform uses distance is incomplete until one knows whether distance excludes candidates, orders them or simply appears on a card. These roles can also coexist.
+Let $C_u(t)$ be the set of profiles eligible for viewer $u$ at time $t$. Eligibility can depend on a constraint, availability or a prior interaction. A hard constraint removes a candidate from the set. Appendix~\ref{app:csp} shows how a shared limit can couple two viewers\textquoteright{} choices. A soft preference changes the order of candidates who remain. A claim that a platform uses distance is incomplete until one knows whether distance excludes candidates, orders them or simply appears on a card. These roles can also coexist.
 
 Let $a_{uv}$ be a model's estimated probability that $u$ likes candidate $v$ after an impression. A one-sided rule can sort by this value. Now let $b_{vu}$ be the probability of a return like conditional on the first like and on $v$ seeing $u$. If each first like guarantees a return impression, an illustrative reciprocal score is
 \[
@@ -139,4 +139,17 @@ To explain who appears on a dating app, begin with who could appear. Then identi
 \clearpage
 \bibliographystyle{plain}
 \bibliography{sources}
+
+\appendix
+\nextsection{Finding feasible introductions with backtracking}\label{app:csp}
+Imagine two people requesting an introduction in the same round. Both can be introduced to A, but only viewer 1 can also be introduced to B. Giving A to the first viewer looks locally sensible and leaves the second viewer without an option. Can both viewers receive an eligible introduction?
+
+\textbf{Model.} Following the constraint satisfaction formulation in A. Shahbahrami's \emph{Artificial Intelligence, Session 7} (slides 6 and 25--36), let $X_1$ and $X_2$ denote the candidates assigned to viewers 1 and 2. Their domains are $D_1=\{A,B\}$ and $D_2=\{A\}$. A complete solution assigns one value from each domain and satisfies $X_1\ne X_2$. The one-introduction capacity is an invented rule for this experiment. Of the two possible pairs $(A,A)$ and $(B,A)$, only $(B,A)$ satisfies it.
+
+\textbf{Method.} The Python program assigns one viewer at a time, tries candidates in the listed order, and skips a candidate already assigned. When a branch runs out of options, it undoes its last assignment and tries the next candidate. Each candidate inspected counts as one check, including a skipped candidate. The output below comes from three runs.
+\VerbatimInput[fontsize=\small,baselinestretch=0.90]{introduction-trace.txt}
+
+\textbf{Results.} Choosing the viewer with the smallest initial domain first gives A to viewer 2 immediately. It finds the same solution in three checks instead of four. The reduction is specific to this input. Restricting both domains to A makes the round infeasible under either order. Page 5 ranks candidates for a single viewer; this experiment shows why several viewers' locally preferred introductions may be impossible to deliver together.
+
+\textbf{Reproduce.} From the unpacked Overleaf ZIP run \texttt{python3 introductions.py}. The experiment used Python 3.12 and the standard library. The included trace lets pdfLaTeX compile the report directly on Overleaf.
 \end{document}

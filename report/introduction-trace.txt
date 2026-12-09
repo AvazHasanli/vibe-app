@@ -1,0 +1,19 @@
+Fixed order | 4 candidate checks
+Try  V1 -> A
+Skip V2 -> A (already used)
+Undo V1 -> A
+Try  V1 -> B
+Try  V2 -> A
+Result: V1 -> B, V2 -> A
+
+Smallest initial domain first | 3 candidate checks
+Try  V2 -> A
+Skip V1 -> A (already used)
+Try  V1 -> B
+Result: V1 -> B, V2 -> A
+
+Both require A | 2 candidate checks
+Try  V1 -> A
+Skip V2 -> A (already used)
+Undo V1 -> A
+Result: no complete assignment

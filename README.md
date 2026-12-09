@@ -16,6 +16,6 @@ Avaz Hasanli defined the research question, selected the global scope, and contr
 - [Evidence register](research/evidence.md) — individual claims traced to their sources, with limits on what the evidence supports.
 - [Research log](research/log.md) — decisions to date and the next comparison.
 
-**Reference edition, 9 December 2026.** This AI-assisted public-source review covers five apps and includes a reproducible synthetic ranking example. Its product descriptions rely on the cited material. Several sources could not be reopened during final preparation. Interviews and firsthand observations are reserved for a later edition.
+**Reference edition, 10 December 2026.** This AI-assisted public-source review covers five apps and includes a synthetic ranking example and a [runnable backtracking experiment](report/introductions.py) on assigning eligible introductions. Its product descriptions rely on the cited material. Several sources could not be reopened during final preparation. Interviews and firsthand observations are reserved for a later edition.
 
 The [blank writing template](report/overleaf-template.zip) is also available.
