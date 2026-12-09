@@ -4,6 +4,8 @@ Why might two dating apps show the same person a different set of profiles? This
 
 The main cases are Tinder, Hinge, Bumble, OkCupid and Badoo. The comparison draws on public product documentation for what each app discloses and on published research for algorithms that can be examined in detail. Each claim about a platform needs a source specific to that platform.
 
+Avaz Hasanli defined the research question, selected the global scope, and contributed the initial collection of app and media sources.
+
 ## Explore the study
 
 - [Read the research report (PDF)](report/matchmaking.pdf) or [download the editable Overleaf project](report/matchmaking-overleaf.zip). In Overleaf choose **New Project → Upload Project**.
