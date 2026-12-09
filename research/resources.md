@@ -1,6 +1,6 @@
 # Annotated resource list
 
-Start with Hannah Fry for intuition, then RECON for an evaluated recommendation method, then Tinder’s public explanation for a product case. Compare what each source calls a successful introduction. Entries below are reading leads unless accompanied by a [source check](evidence.md).
+Start with Hannah Fry for intuition, then RECON for an evaluated recommendation method, then Tinder’s public explanation for a product case. Track which candidate information each source says can change who appears first. Entries below are reading leads unless accompanied by a [source check](evidence.md).
 
 ## Research papers
 

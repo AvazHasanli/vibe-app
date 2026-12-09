@@ -1,10 +1,12 @@
 # Research guide
 
-**Working question.** How do dating platforms decide whom to show, how do researchers model interest in both directions, and what evidence connects recommendations to outcomes people value?
+**Main research question.** How do dating apps differ in the way they select and rank the profiles each person sees?
+
+For each method, trace the path from the candidate pool to the ordered list of recommendations. Then ask “What counts as success at each step?” as an evaluation question. A method evaluated on replies can tell us something different from one evaluated on mutual likes.
 
 | Stage | Question to investigate | Detail to extract |
 | --- | --- | --- |
-| Eligibility | Who could appear in this person's candidate pool? | Hard constraints, preferences and whether each applies in one or both directions. Relate candidate filtering to the course material on constraints in Session 7. |
+| Eligibility | Who could appear in this person's candidate pool? | Hard constraints, preferences and whether each applies in one or both directions. |
 | Ranking | Among eligible candidates, who appears first? | Available inputs, scoring target, comparison method and the signals the system could actually observe. |
 | Reciprocal interest | How does the method account for both people? | Which direction each prediction describes, how the predictions are combined, and what happens when they disagree. |
 | Visibility | Who repeatedly gets shown, and who gets few opportunities? | Exposure per eligible person, rank position, and how past exposure affects the training data. |
@@ -19,6 +21,6 @@
 4. Follow each reel or interview claim back to a paper, product page or filing. Record whether the evidence came from a caption, actual playback or a transcript. For popularity claims, identify the app, market, time range and metric. Share price, paying users and active users answer different questions.
 5. Compare like with like. For example, 30 replies from 100 matches and 30 replies from 1,000 impressions describe different rates even if they came from the same interaction history. For observational results, record a plausible alternative explanation.
 
-**Optional AI demonstration.** Design a fictional candidate pool small enough to inspect by hand. Define eligibility and two directional preference scores. Predict how the ranking will change before computing it. Publish the inputs, scoring rule and resulting order together, then identify an outcome the scores cannot measure. Label any invented rule as an illustration. The choice of scores and the interpretation belong to the student.
+**Optional AI demonstration.** Design a fictional candidate pool small enough to inspect by hand. Define eligibility and two directional preference scores. Predict how the ranking will change before computing it. Publish the inputs, scoring rule and resulting order together, then identify an outcome the scores cannot measure. Label any invented rule as an illustration.
 
 Use [the evidence register](evidence.md) for claims and [the log](log.md) for decisions. A reader should be able to open the source and find the passage or table supporting each finding.

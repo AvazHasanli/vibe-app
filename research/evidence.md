@@ -11,7 +11,7 @@ Use one entry per claim. Record the source location, population or product versi
 | Design and population | Australian cross-sectional self-report survey. Of 437 respondents, 129 reported current swipe-based dating-app use. |
 | Outcome measured | The paper reports associations between current use and psychological distress and depression after adjustment. |
 | Limits | The survey cannot establish the direction of causation. It does not identify the ranking algorithm anyone experienced. |
-| Review status | Caption and paper identified. Video playback unverified. Student interpretation pending. |
+| Review status | Caption and paper identified. Video playback unverified. |
 
 ## Next entries to investigate
 

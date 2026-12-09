@@ -1,17 +1,14 @@
-# How dating apps decide who you see
+# How Dating Apps Decide Who You See — A Comparative Study of Matchmaking Algorithms
 
-A global, research-based Artificial Intelligence course project about a curious ranking problem. A system can recommend someone you would like to meet. What does it need to know to recommend someone who would also like to meet you? And what evidence would show that the introduction worked?
+Why might two dating apps show the same person a different set of profiles? This independent study compares how dating apps select eligible profiles, rank them and account for the possibility that interest runs both ways.
 
-**Project status · Research in progress.** The course requirements, reading list and first source check are available below. The comparative analysis, final report and presentation are pending.
+The main cases are Tinder, Hinge, Bumble, OkCupid and Badoo. The comparison draws on public product documentation for what each app discloses and on published research for algorithms that can be examined in detail. Each claim about a platform needs a source specific to that platform.
 
-| If you want to… | Start here |
-| --- | --- |
-| See what the assignment asks for | [Course requirements and deliverables](research/course-brief.md) |
-| Understand the research questions and how evidence will be collected | [Research guide](research/guide.md) |
-| Read papers, check how apps describe their features, or watch the saved videos | [Annotated resource list](research/resources.md) |
-| Trace a claim from a reel to its original paper | [Evidence register](research/evidence.md) |
-| See what has actually been done and what comes next | [Research log](research/log.md) |
+## Explore the study
 
-The main cases are Tinder, Hinge, Bumble, OkCupid and Badoo. The reading list also includes services in other markets and social-discovery apps for comparison. “Global” describes the scope of the search. Each empirical finding needs its own population, location and date.
+- [Research guide](research/guide.md) — the comparison questions, search method and evidence criteria.
+- [Annotated resource list](research/resources.md) — papers, product documentation, talks and media leads.
+- [Evidence register](research/evidence.md) — individual claims traced to their sources, with limits on what the evidence supports.
+- [Research log](research/log.md) — decisions to date and the next comparison.
 
-The project follows a recommendation from eligibility and ranking through a possible match, reply, meeting and relationship. Each stage poses a different measurement problem. Public product descriptions, published experiments and creator commentary each have a different role in answering it.
+**Current status.** Source collection is underway. The first evidence entry traces a reel to its original paper. The cross-app ranking comparison is still in progress.
