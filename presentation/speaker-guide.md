@@ -1,7 +1,7 @@
 # How Dating Apps Decide Who You See
 ## Speaker guide for the comparative study
 
-**Use the PowerPoint on screen and this guide beside you.** Only the quoted passages are meant to be spoken. Each slide has a delivery cue, an elapsed-time target and a page in the Overleaf report. The targets allow about eight minutes including pauses. Use your own phrasing as soon as you can explain the example from memory.
+**Use the PowerPoint on screen and this guide beside you.** Only the quoted passages are meant to be spoken. Each slide has a delivery cue, an elapsed-time target and a page in the Overleaf report. The targets allow about nine minutes including pauses. Use your own phrasing as soon as you can explain the example from memory.
 
 **The question to keep in view.** How do dating apps select and order the people each viewer gets to see? “What counts as success?” comes later, when you evaluate a recommendation. Lead with the decision about who appears.
 
@@ -14,10 +14,11 @@
 - **Page 5 · Worked ranking reversal.** Use slides 7 and 9 for the arithmetic. Slide 8 deliberately steps away from the example. Resume with the same candidate B on slide 9.
 - **Page 6 · Interaction data.** Use slides 10, 11 and 13 for missing feedback, unequal visibility and behavioral studies.
 - **Page 7 · Evaluation.** Use slides 12 and 14 for denominators, follow-up and retention.
-- **Page 8 · Interpretation and fieldwork.** Use slides 15 and 17 for planned interviews and your conclusion.
-- **Page 9 · References.** Show slide 16 briefly. Use page 9 when someone asks for the original paper.
+- **Page 8 · Interpretation and fieldwork.** Use slides 17 and 19 for planned interviews and your conclusion.
+- **Page 9 · References.** Show slide 18 briefly. Use page 9 when someone asks for the original paper.
+- **Page 10 · Appendix A.** Slides 15–16 trace the Python solver and compare all three runs.
 
-**Timing checkpoints.** Reach the ranking chart around 2:55, finish the return-exposure example by 4:40, and reach the closing slide around 7:30. Keep the report PDF open at page 5 for questions. In an online talk, share the slideshow window so your notes stay on your own screen.
+**Timing checkpoints.** Reach the ranking chart around 2:55, finish the return-exposure example by 4:40, start the backtracking demonstration at 6:55, and reach the closing slide around 8:35. Keep the report PDF open at page 5 for questions. In an online talk, share the slideshow window so your notes stay on your own screen.
 
 <!-- page -->
 ## Opening the question
@@ -92,7 +93,7 @@
 > This fictional week starts with a thousand impressions. They lead to 150 first likes, 60 matches, and 24 replies within seven days of matching. If I ask how often a match led to a reply, I divide 24 by 60 and get 40 percent. If I ask how often an impression led to a reply, I divide 24 by a thousand and get 2.4 percent. Same people, same week, different question.
 
 <!-- page -->
-## From observable behavior to the conclusion
+## What the studies measured
 
 ### 13 · What two empirical studies actually measure
 **6:05–6:30 · Report p. 6.** Name the setting before giving the finding. This tells your audience why the two papers answer different questions.
@@ -104,20 +105,38 @@
 
 > Suppose someone stops opening the app. They might have met a partner, or they might have had a discouraging experience. The app sees the same inactivity in both cases. To test whether a ranking policy prioritizes engagement at the expense of good introductions, I would need evidence about the policy and follow-up on what happened to the people affected.
 
-### 15 · What routine users can add
-**6:55–7:20 · Report p. 8.** Use future tense for the planned interviews in this edition. Share a real quotation only if you later obtain permission and update the evidence.
+<!-- page -->
+## Demonstrating the implementation
+
+### 15 · Can both viewers get an introduction?
+**6:55–7:30 · Report p. 10 (Appendix A).** Point to each viewer’s options on the left. On the right, pause on “Undo.” That is the step to explain if someone asks where the backtracking happens.
+
+> So far we ranked profiles for one viewer. Now two viewers need introductions in the same round. In this fictional example, each candidate can be used once. Viewer one can meet A or B. Viewer two can meet only A. Watch what happens when we give A to viewer one. Viewer two gets stuck. The program goes back, gives B to viewer one, and frees A for viewer two. That step back is backtracking.
+
+### 16 · Three runs of the same Python solver
+**7:30–8:00 · Report p. 10 (Appendix A).** Point to four, three and two in order. The final run changes the input. Its two checks end in a failure to find a complete assignment.
+
+> The program checks four candidates in the first run, counting each attempt even when the candidate is already taken. Starting with viewer two, who has fewer options, gets the same assignment in three checks. Finally, suppose both viewers can meet only A. The program checks twice and reports that no complete assignment exists. That is a useful result too. It tells us the rules cannot all be satisfied.
+
+**If asked to reproduce it.** Run python3 introductions.py from the unpacked Overleaf project. The first trace contains an undo. That line reverses a choice without inspecting another candidate, which is why five action lines correspond to four checks. Session 7 calls the choices variables, their allowed values domains, and the rules linking them constraints.
+
+<!-- page -->
+## Closing the talk
+
+### 17 · What routine users can add
+**8:00–8:25 · Report p. 8.** Use future tense for the planned interviews in this edition. Share a real quotation only if you later obtain permission and update the evidence.
 
 > In the next stage I want to ask routine users about one recent session. What settings did they choose? What did the app show or say? What made them think it recommended that person? The first two answers describe observations. The third gives an interpretation I can compare with the documentation.
 
-### 16 · Selected sources
-**7:20–7:30 · Report p. 9.** Show the sources briefly. One pointer is enough.
+### 18 · Selected sources
+**8:25–8:35 · Report p. 9.** Show the sources briefly. One pointer is enough.
 
 > RECON is a good starting point for reciprocal recommendation. The full references and the product sources are in the report.
 
-### 17 · Who you see depends on three decisions
-**7:30–8:00 · Report pp. 5, 8.** Look away from the slide for the final sentence. Pause before inviting questions.
+### 19 · Who you see depends on three decisions
+**8:35–9:05 · Report pp. 5, 8.** Look away from the slide for the final sentence. Pause before inviting questions.
 
-> Remember the three profiles. A won when we predicted my first like. B won when we considered interest on both sides. C won when B had fewer chances to see me. So when an app says someone is a good recommendation, I now ask three questions. Who was eligible? What outcome was predicted? And did both people get a chance to act? Thank you. I’m happy to take questions.
+> Remember the three profiles. A won when we predicted my first like. B won when we considered interest on both sides. C won when B had fewer chances to see me. The Python round showed how two viewers can compete for one introduction. So when an app says someone is a good recommendation, I now ask three questions. Who was eligible? What outcome was predicted? And did both people get a chance to act? Thank you. I’m happy to take questions.
 
 <!-- page -->
 ## The numbers behind slides 6–12
@@ -140,7 +159,7 @@
 
 **Where exactly is the AI?** A recommender can learn from interaction data to estimate preferences or order eligible candidates. A reciprocal model considers the direction from viewer to candidate and from candidate to viewer. The multiplication on slide 6 combines estimates. It illustrates the ranking decision. Learning the estimates from data is a separate task. See report p. 3.
 
-**Did you implement or test a dating app’s algorithm?** This edition reviewed public disclosures and published work and calculated a synthetic example. The CRRS code release was inspected. Its training experiments were not rerun. No production code, private accounts or live recommendation logs were examined. See pp. 2–3.
+**What did you implement?** The project includes a Python backtracking solver for a fictional introduction round. It searches for an assignment satisfying both viewers’ eligibility and the one-use rule. Page 5 demonstrates ranking with a separate numerical example. No commercial ranking system was tested. See pp. 5 and 10.
 
 **Which app has the best algorithm?** The available evidence cannot rank the five by quality. A credible comparison would need a shared outcome, comparable users and candidate pools, a follow-up period and a way to account for differences in exposure. See pp. 4 and 7.
 
@@ -160,9 +179,9 @@
 ### Rehearse in three passes
 
 1. **Explain page 5 without the script.** Draw A, B and C on paper. Explain why each can come first, and say exactly what changed on each occasion. If you can do that, you can recover the middle of the talk even if you forget a line.
-2. **Time the actual PowerPoint.** Start the slideshow and speak at your normal pace. Pause while pointing at bars or percentages. If you run long, shorten the introductions to papers on slides 3 and 13 and use one sentence on slide 16.
+2. **Time the actual PowerPoint.** Start the slideshow and speak at your normal pace. Pause while pointing at bars or percentages. If you run long, shorten the introductions to papers on slides 3 and 13 and use one sentence on slide 18.
 3. **Practice answering one skeptical question.** Ask someone to challenge the 80% match label or the retention claim. Answer once in plain language and once with the relevant source or calculation.
 
-**If you get only five minutes.** Give about 45 seconds to slides 1–3, 40 seconds to slides 4–5, 100 seconds to slides 6–9, 55 seconds to slides 10–12, and 60 seconds to slides 13–17. Use one sentence each for slides 8, 13, 14 and 15, and point briefly to the references. Preserve the arithmetic on slide 7 and the change in exposure on slide 9.
+**If you get only five minutes.** Allow 40 seconds for slides 1–5, 85 seconds for slides 6–9, 65 seconds for slides 10–14, 65 seconds for the Python demonstration on slides 15–16, and 45 seconds for slides 17–19. Keep one multiplication from page 5 and one undo from page 10. Each shows a different algorithmic decision.
 
-**If you have ten minutes.** Use the extra time to show the threshold for B on report page 5 and unpack the two 40% rates on page 7. Those examples deepen the answer to the research question. Leave the remaining time for discussion.
+**If you have ten minutes.** Use the remaining minute for one question. Keep page 5 ready for questions about the ranking reversal and page 10 for questions about how the Python checks were counted.
