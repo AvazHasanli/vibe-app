@@ -6,10 +6,13 @@ The main cases are Tinder, Hinge, Bumble, OkCupid and Badoo. The comparison draw
 
 ## Explore the study
 
-- [Report template (PDF)](report/report-template.pdf) and [Overleaf source ZIP](report/overleaf-template.zip). To edit, choose **New Project → Upload Project** in Overleaf and upload the ZIP.
+- [Read the research report (PDF)](report/matchmaking.pdf) or [download the editable Overleaf project](report/matchmaking-overleaf.zip). In Overleaf choose **New Project → Upload Project**.
+- [Download the PowerPoint with speaker notes](presentation/matchmaking.pptx) or [read the slides as a PDF](presentation/matchmaking-slides.pdf).
 - [Research guide](research/guide.md) — the comparison questions, search method and evidence criteria.
 - [Annotated resource list](research/resources.md) — papers, product documentation, talks and media leads.
 - [Evidence register](research/evidence.md) — individual claims traced to their sources, with limits on what the evidence supports.
 - [Research log](research/log.md) — decisions to date and the next comparison.
 
-**Current status.** Source collection is underway. The first evidence entry traces a reel to its original paper. The cross-app ranking comparison is still in progress.
+**Reference edition, 9 December 2026.** This AI-assisted public-source review covers five apps and includes a reproducible synthetic ranking example. Its product descriptions rely on the cited material. Several sources could not be reopened during final preparation. Interviews and firsthand observations are reserved for a later edition.
+
+The [blank writing template](report/overleaf-template.zip) is also available.

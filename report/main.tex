@@ -1,64 +1,142 @@
 \documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{booktabs,tabularx,array,xcolor,microtype}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
 \input{glyphtounicode}
 \pdfgentounicode=1
-\usepackage[margin=27mm]{geometry}
-\usepackage{booktabs,tabularx,xcolor}
-\usepackage[hidelinks]{hyperref}
 \urlstyle{same}
-\definecolor{ink}{HTML}{16394A}
-\hypersetup{pdftitle={How Dating Apps Decide Who You See},pdfsubject={Comparative study of matchmaking algorithms, working template}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
-% Replace each writing prompt with your own text. Cite sources with
-% \cite{pizzato2010}, for example. Add new records to sources.bib.
-\newcommand{\prompt}[1]{\textit{#1}\par}
+\setlength{\parskip}{6pt plus 1pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\nextsection}[1]{\clearpage\section{#1}}
+\title{How Dating Apps Decide Who You See\\[4pt]\large A Comparative Study of Matchmaking Algorithms}
+\author{Independent research \textperiodcentered\ AI-assisted reference edition}
+\date{9 December 2026}
 \begin{document}
-{\small\sffamily\color{ink} RESEARCH REPORT\quad /\quad WORKING TEMPLATE}\par
-\bigskip
-{\huge\bfseries How Dating Apps Decide Who You See}\par
-{\Large A Comparative Study of Matchmaking Algorithms}\par
-\medskip
-Avaz Hasanli
-\bigskip
-
+\maketitle
 \begin{abstract}
-\prompt{Complete this paragraph last. State the question, identify the sources and cases actually examined, and summarize the most important comparison and its limitation.}
+Dating apps decide which encounters become possible before they observe a single swipe. This review compares the decisions documented for Tinder, Hinge, OkCupid, Bumble and Badoo with published work on reciprocal recommendation. Evidence varies by platform: a named ranking input, a displayed compatibility score and permission to send a message describe different decisions. A worked example isolates the effect of predicting mutual interest. With the same three candidates, a change of objective moves the highest-ranked profile to last place. Accounting for the recipient's opportunity to see the viewer changes the order again. These results illustrate why a match rate alone cannot identify the algorithm behind a feed. The evidence consists of published sources and explicitly synthetic examples. The next edition can extend the comparison with firsthand accounts.
 \end{abstract}
+\section{The decision before the swipe}
+Imagine opening two apps on the same evening with the same age range and distance preference. The first profiles could differ because different people joined, because the services interpret a preference differently, or because each predicts a different outcome for an introduction. Looking at the screens cannot distinguish these explanations. It does identify the question that an algorithmic comparison needs to answer. At which decision did the lists diverge?
 
-\section{Research question and objectives}
-How do dating apps differ in the way they select and rank the profiles each person sees?
-\prompt{Explain what led you to this question. Define what you mean by a recommendation and a match. Name the apps you examine and explain why you selected them.}
+This review asks how dating apps differ in the way they select and rank the profiles each person sees. The scope is international. Each empirical study retains its particular population, place and period. A result about first messages in four American cities has a narrower scope than an explanation of how a reciprocal prediction works. Finkel and colleagues distinguish access to potential partners, communication and matching in their review of online dating. That distinction helps locate what each source actually studies \cite{finkel2012}.
 
-\section{Sources and comparison method}
-\prompt{Describe the search you actually carried out. Give the search terms, dates and selection criteria. Explain how you traced claims to papers or platform documents and how you recorded undisclosed details.}
+The unit of analysis is a recommendation opportunity: a viewer, a candidate and a moment at which the candidate could be shown. Two members might belong to a service for months without seeing each other. Treating that pair as two rejections would turn missing opportunities into preferences. Once both people can choose independently, this problem of observation arises on both sides.
 
-\section{Literature review}
-\prompt{Choose two studies that address a similar recommendation problem. For each, identify the data, the algorithm, the baseline and the outcome measured. Give a table or page number for each result you discuss. Explain whether those results can be compared.}
+\nextsection{Method and strength of evidence}
+This structured narrative review combines official product explanations, technical papers and empirical studies of behavior. The five cases were selected because they expose different parts of the introduction process. Badoo is included despite limited ranking detail in the collected material. Omitting every service for which a precise scoring claim could not be made would make the industry appear more transparent than the source collection supports. This purposive sample cannot establish the prevalence of any technique across the market.
 
-\section{Comparative analysis}
-\prompt{Follow a profile from eligibility through ranking. Identify what information the method uses about each person. Use the table below to organize your evidence, then explain the most consequential similarity or difference in your own words.}
+Each source was examined through four questions. What event starts the observation? Who had the opportunity to participate? Which quantity was measured or predicted? Which detail would another reader need to reproduce the claim? A paper may specify a scoring rule precisely while studying a service outside the five cases. The rule then illustrates a feasible approach. Assigning that rule to a named platform would require further evidence.
 
-\begin{tabularx}{\linewidth}{@{}l*{3}{>{\raggedright\arraybackslash}X}@{}}
-\toprule
-Case & Documented input & Role in selection or ranking & Source and locator \\
-\midrule
-% Add one row per supported mechanism, with a citation and a locator.
-\emph{App or method} & \emph{Signal} & \emph{Documented effect} & \emph{Page or section} \\
-\bottomrule
-\end{tabularx}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule Evidence & Question supported & Limit to record \\ \midrule
+Product documentation & What role does the company attribute to the feature? & Defaults can change by time, account or market. \\
+Algorithm paper & Which inputs and objectives produced a ranking in the study? & A research model may differ from a deployed system. \\
+Behavioral study & What association appears in a defined population? & Prior exposure can shape the observed sample. \\
+Creator commentary & Which claim warrants investigation? & Locate the underlying source before attributing a finding. \\
+\bottomrule\end{tabularx}\end{center}
 
-\section{Evaluation and limitations}
-\prompt{Choose a paper that measures recommendation quality. What counted as success? Identify the denominator, the population and an outcome the study could not observe. Describe how that limits your interpretation.}
+One source trail began with a reel about swipe apps and mental health. Its cited Australian study included 437 survey respondents, of whom 129 reported current swipe-app use. The researchers reported adjusted associations with distress and depression \cite{holtzhausen}. The survey did not identify the scoring system anyone experienced or measure a change after a new ranking policy. A source can support an observation about users while supplying no evidence about which profile appeared first.
 
-% If you conduct an original experiment, add its setup, inputs, procedure,
-% results and limitations here. Attribute published experiments to their authors.
-\section{Conclusion}
-\prompt{Answer the main question using your strongest documented comparison. Identify a specific uncertainty and what evidence would help resolve it.}
+This edition uses the project's collected bibliography. Several publishers and app sites were inaccessible during the final preparation pass. Feature descriptions reflect the cited material and earlier source checks. Exact current settings and regional rollouts were not audited. No accounts were created for this analysis. The worked example uses invented probabilities, and the interview protocol later in the report describes prospective work.
 
-% The template lists starting sources. For the finished report, remove
-% the next two lines so only works cited in your text appear as references.
-\renewcommand{\refname}{Starting references}
-\nocite{pizzato2010,finkel2012,tinder,okcupid}
+\nextsection{From eligibility to reciprocal prediction}
+Let $C_u(t)$ be the set of profiles eligible for viewer $u$ at time $t$. Eligibility can depend on a constraint, availability or a prior interaction. A hard constraint removes a candidate from the set. A soft preference changes the order of candidates who remain. A claim that a platform uses distance is incomplete until one knows whether distance excludes candidates, orders them or simply appears on a card. These roles can also coexist.
+
+Let $a_{uv}$ be a model's estimated probability that $u$ likes candidate $v$ after an impression. A one-sided rule can sort by this value. Now let $b_{vu}$ be the probability of a return like conditional on the first like and on $v$ seeing $u$. If each first like guarantees a return impression, an illustrative reciprocal score is
+\[
+s(u,v)=a_{uv}b_{vu}.
+\]
+The conditioning is essential. Multiplying two marginal probabilities would require a further assumption about dependence. If the return impression has probability $e_{vu}$ given the first like, the event chain gives $s(u,v)=a_{uv}e_{vu}b_{vu}$. A low mutual-like rate can result from limited opportunity to reciprocate even when the pair might have liked each other.
+
+RECON formulates people recommendation as a problem in which both parties have preferences and both can decline an interaction \cite{pizzato2010}. The product rule above is a teaching model for this review. RECON supplies the motivation for examining reciprocity; its implementation should be read in the original paper. A statement that a recommendation is relevant gains precision when it names the person whose preference is predicted and the event that reveals that preference.
+
+A later study by Yang and colleagues reframes the evaluation around the effect of recommending a pair. A likely interaction may have occurred even without that particular recommendation. Their 2024 work applies a potential-outcomes approach and considers both dating and recruitment. The authors' released code defaults to CRRS on the Libimseti dataset. Their README identifies the processed dating data as public and the recruitment data as withheld for privacy \cite{yang}. This makes the dating implementation inspectable while limiting independent reproduction across both domains. This review inspected the release and did not rerun its experiments.
+
+Several algorithm families answer adjacent questions. Matrix factorization represents users and items through learned vectors \cite{koren}. A people recommender can distinguish a person's role as chooser from their role as candidate. Bayesian Personalized Ranking learns pairwise order from implicit feedback, with the interpretation depending on how unobserved alternatives are sampled \cite{bpr}. Stable matching seeks an assignment with no blocking pair under specified preferences and constraints \cite{gale}. An ordered feed can exist without any final assignment. A resemblance between a named feature and a textbook algorithm is insufficient to identify the software behind it.
+
+\nextsection{What five dating apps disclose}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule Case & Public description & Scope of the inference \\ \midrule
+Tinder & Its recommendation explanation discusses recent activity, proximity and likes \cite{tinder}. & Named signals can influence recommendations. Exact weights and their combined effect are undisclosed here. \\
+OkCupid & Match Questions contribute to a displayed match percentage \cite{okcupid}. & A percentage summarizes explicitly supplied information. Its relation to feed position is unresolved. \\
+Hinge & Most Compatible presents a recommendation framed around potential mutual interest \cite{hinge}. & The feature has a stated target. The precise scoring rule and its calibration are undisclosed here. \\
+Bumble & Opening Moves and conversation rules shape how contact begins after a match \cite{bumble}. & These rules affect the interpretation of reply data. They leave the pre-match ordering function open. \\
+Badoo & Encounters offers profile discovery and a chance to react \cite{badoo}. & The interface establishes a decision opportunity. The collected material gives limited evidence about candidate ordering. \\
+\bottomrule\end{tabularx}\end{center}
+
+Tinder and OkCupid illustrate the difference between information learned from behavior and information volunteered in response to a question. Behavioral data accumulate through interaction and therefore depend on prior exposure. An explicit answer can describe a preference the app has never observed in a swipe, but its meaning depends on the question and on who chose to answer. There is no common numerical scale here. Reading an 80 percent match label as an 80 percent probability of a date would require both a defined outcome and calibration against that outcome.
+
+Hinge and Bumble expose different parts of an introduction. A feature that recommends a mutually promising person describes the purpose of a selection. A messaging rule changes what can happen after selection. A comparison that calls both matching accuracy would erase the stage at which the products differ. A person using Badoo can describe the sequence of cards and reactions, yet several hidden candidate pools or ordering rules might produce that same sequence.
+
+Tinder also describes moving away from an earlier Elo approach \cite{tinder}. A scalar rating can supply a general ordering of people, whereas a score for a particular pair can give two viewers entirely different orders of the same candidates. The historical reference helps explain a model family. It cannot supply a current formula or establish that another app uses the same score.
+
+\nextsection{A reproducible ranking reversal}
+Consider a fictional viewer and three eligible candidates. The probabilities below are deliberately invented. Their meanings follow Section 3. In this example the return impression is guaranteed after a first like. Holding inputs and candidate pool fixed lets us isolate the effect of changing only the ranking objective.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Candidate & First like $a$ & Return like $b$ & Mutual $ab$ & Mutual rank \\ \midrule
+A & 0.90 & 0.20 & 0.180 & 3 \\
+B & 0.70 & 0.65 & 0.455 & 1 \\
+C & 0.50 & 0.80 & 0.400 & 2 \\
+\bottomrule\end{tabular}\end{center}
+Sorting by the first like gives A, B, C. Sorting by mutual likelihood gives B, C, A. If only the first card is seen, choosing B instead of A lowers the modelled first-like probability by 0.20 and increases the modelled mutual-like probability by 0.275. These are absolute probability differences for one synthetic impression. Nothing in this calculation estimates the gain a real service would obtain in deployment.
+
+\subsection*{Sensitivity to an uncertain estimate}
+Keep A and C fixed. B beats C when $0.70b_B>0.40$, or $b_B>4/7\approx0.571$. The assumed return probability of 0.65 clears that threshold. If $b_B$ falls to 0.55, B scores 0.385 and C takes first place. Reporting a score to three decimal places cannot resolve uncertainty about an input that straddles a decision boundary.
+
+Now suppose B sees the viewer following only half of first likes, while A and C see every return opportunity. B scores $0.70\times0.50\times0.65=0.2275$. Its estimated interest once exposed is unchanged. C takes first place because its opportunity to respond is greater. A model trained only on completed matches could attribute this difference to preferences when delivery was responsible.
+
+Finally, remove B with an eligibility constraint. Neither ranking rule can recover that introduction. These three variations distinguish exclusion, low predicted preference and limited return exposure. They can lead to the same visible event, a person missing from the first position, for different reasons. When examining a claim about a commercial app, the useful first question is which of those mechanisms the evidence allows us to distinguish.
+
+\nextsection{What interaction data can teach a system}
+A like records an action. An unobserved pair may represent a rejection, a position the viewer never reached or a candidate never offered. Implicit-feedback models make assumptions about these unobserved alternatives \cite{bpr}. Dating adds a second observation problem because the other party also needs an opportunity to respond. Labelling all silent pairs as negatives can teach a system to reproduce a previous delivery policy.
+
+Imagine that 100 profiles assigned high positions receive 20 likes and 100 profiles assigned low positions receive five. The difference is consistent with better predictions near the top. It is also consistent with many viewers ending a session early. To distinguish the explanations, an analyst would need the actual impression counts, rank positions and the process by which profiles reached those positions. Even a logged impression may represent a card rendered on a screen more reliably than a card given the viewer's attention.
+
+\subsection*{Whose exposure is being measured?}
+A viewer-side metric averages outcomes among people requesting recommendations. A candidate-side metric asks how the available attention was distributed. In a synthetic day with ten eligible candidates and 100 impressions, ten impressions each gives the same mean as 91 impressions for one person and one for each of the other nine. The medians are ten and one. An average alone would hide the concentration. The denominator should identify which accounts were eligible and active in the period under study.
+
+Bruch and Newman analyzed messaging patterns in four American cities and described a hierarchy of desirability derived from a messaging network \cite{bruch}. The measure depends on who contacted whom in that population. It establishes neither a universal attractiveness score nor the service's ranking code. Joel and colleagues investigated whether information collected before speed dates predicted later attraction \cite{joel}. Predicting a person's distinctive attraction to a particular partner proved difficult. Their study concerns first meetings, a different event from an app impression. A model can predict who clicks reasonably well while leaving considerable uncertainty about who will feel chemistry.
+
+These findings suggest a demanding question for any reported improvement. Did a model learn about preferences or about who previously had access to whom? A reproducible evaluation should describe its collection policy and negative sampling, identify exclusions, and use time-ordered evaluation when future information could otherwise enter training. A model that predicts a historical log accurately may behave differently once its own recommendations shape the next log.
+
+\nextsection{What counts as success after a recommendation?}
+A useful metric identifies an event, a denominator and a time window. Suppose 1,000 distinct first impressions yield 150 first likes and 60 mutual matches. Of those matches, 24 generate a reply within seven days of matching. Assume full follow-up for each match and a single count per pair. These illustrative counts yield four different rates.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule Question & Calculation & Rate \\ \midrule
+First like per impression & $150/1{,}000$ & 15\% \\
+Match per first like & $60/150$ & 40\% \\
+Reply per match & $24/60$ & 40\% \\
+Reply per impression & $24/1{,}000$ & 2.4\% \\
+\bottomrule\end{tabular}\end{center}
+Two rates happen to equal 40 percent and describe different transitions. A filter might improve replies per match by allowing fewer marginal matches through. If it also reduces reply-producing introductions per impression, the overall chance to start a conversation could fall. Additional conversations can also increase workload for people who already receive many messages. Reporting both perspectives makes the trade-off visible.
+
+People who match late in the observation period have had less time to reply. A fixed follow-up period, or an explicit treatment of censoring, helps make comparisons interpretable. A week without a reply can be measured from logs. A satisfying date requires another source of information. Voluntary follow-up introduces further selection because people who report an outcome may differ from those who quietly leave.
+
+\subsection*{Retention and competing explanations}
+Someone might leave after a successful introduction, after a disappointing interaction, after relocating or for reasons unrelated to dating. Share price, revenue and paying-user counts describe still other units. None identifies the objective used by an individual ranking model. The hypothesis that a commercial incentive changes recommendations is open to investigation. Establishing it would require evidence about a policy, a credible comparison and its effects. Declining app use alone cannot settle the question.
+
+Even a randomized comparison needs care. Showing a candidate to more viewers may change how much attention that candidate can give to everyone else. If an evaluation assumes that one person's treatment has no effect on another person's outcome, a two-sided market can violate that assumption. A useful result therefore states who experienced the change, how long outcomes were tracked and whether the measured gain extended beyond the group receiving the new recommendations.
+
+\nextsection{Interpretation and future field evidence}
+Across the five cases the most visible differences concern the decisions each service explains publicly. Tinder identifies inputs to recommendation, OkCupid surfaces question-based compatibility, Hinge gives a recommendation a reciprocal purpose, Bumble documents how a conversation can begin, and Badoo offers a discovery interface whose upstream order remains difficult to infer. The strongest common conclusion is that the candidate set, the target of the prediction and the exposure of each party must be considered together. A visible percentage on one app and a mutual like on another do not measure the same event.
+
+The worked example demonstrates why those distinctions matter even with all inputs available. Changing the objective alone moves A from first place to last. Altering one input about return exposure then changes the winner again. If even the objective and the available alternatives are hidden, a handful of recommendations cannot identify a unique ranking rule. This is an empirical limit on the question we can answer from public evidence. A detailed case study can still explain which mechanisms are documented, which remain plausible and what would distinguish them.
+
+\subsection*{A follow-up with routine users}
+A useful interview would reconstruct one recent session. Which preferences had the person set? What explanation appeared beside a recommendation? What happened after a mutual like? Asking for a sequence before asking why it happened helps distinguish an observation from a theory. A participant who changed a distance setting and later saw different profiles can describe a sequence worth investigating. The pool and time of day may have changed too.
+
+With consent, record the app, approximate period, optional broad region, observed feature and the participant's own explanation. Avoid identifying details about people shown in the app. Obtain separate permission before quoting anyone. Report disagreements and sample size. A small convenience sample can reveal a recurring experience among participants while leaving its frequency in the wider population unknown. This reference edition contains no participant accounts.
+
+\subsection*{Conclusion}
+To explain who appears on a dating app, begin with who could appear. Then identify what the ranking predicts for each side and whether both people receive the opportunity to act. Finally, compare the predicted event with the outcome people value. This sequence explains why reasonable algorithms can recommend different people to the same viewer and why even a well-predicted mutual like leaves the question of a good relationship open.
+
+\clearpage
 \bibliographystyle{plain}
 \bibliography{sources}
 \end{document}
