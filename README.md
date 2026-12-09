@@ -10,6 +10,7 @@ Avaz Hasanli defined the research question, selected the global scope, and contr
 
 - [Read the research report (PDF)](report/matchmaking.pdf) or [download the editable Overleaf project](report/matchmaking-overleaf.zip). In Overleaf choose **New Project → Upload Project**.
 - [Download the PowerPoint with speaker notes](presentation/matchmaking.pptx) or [read the slides as a PDF](presentation/matchmaking-slides.pdf).
+- [Presentation speaker guide (PDF)](presentation/speaker-guide.pdf) or [read it on GitHub](presentation/speaker-guide.md) for the timed script, report page map and Q&A.
 - [Research guide](research/guide.md) — the comparison questions, search method and evidence criteria.
 - [Annotated resource list](research/resources.md) — papers, product documentation, talks and media leads.
 - [Evidence register](research/evidence.md) — individual claims traced to their sources, with limits on what the evidence supports.
